@@ -1,0 +1,16 @@
+# Spring Boot
+Backend/MovieBookingApplication/MovieBookingApplication/target/
+
+# React
+Frontend/node_modules/
+Frontend/dist/
+
+# Zip files
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
