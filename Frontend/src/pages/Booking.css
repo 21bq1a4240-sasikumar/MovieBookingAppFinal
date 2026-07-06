@@ -1,0 +1,175 @@
+.booking-header {
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+}
+
+.booking-header h1 {
+  font-size: 2.4rem;
+}
+
+.booking-sub {
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.theater {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 32px 16px 40px;
+  margin-bottom: 28px;
+}
+
+.screen {
+  width: min(560px, 90%);
+  height: 34px;
+  border-radius: 50% / 100% 100% 0 0;
+  background: linear-gradient(180deg, rgba(227, 165, 72, 0.35), rgba(227, 165, 72, 0.05));
+  color: var(--text-muted);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 8px;
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  border-bottom: 2px solid rgba(227, 165, 72, 0.5);
+}
+
+.seat-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.row-label {
+  width: 18px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.seat {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px 6px 3px 3px;
+  border: 1px solid var(--border);
+  background: var(--surface-hi);
+  transition: transform 0.12s ease, background 0.12s ease, border-color 0.12s ease;
+}
+
+.seat:not(.seat-occupied):hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.seat-selected {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
+.seat-occupied {
+  background: var(--border);
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.legend {
+  display: flex;
+  gap: 22px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  align-items: center;
+}
+
+.legend span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend i.seat {
+  display: inline-block;
+  pointer-events: none;
+}
+
+.booking-footer {
+  position: sticky;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  gap: 20px;
+}
+
+.footer-label {
+  margin: 0;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.footer-seats {
+  margin: 4px 0 0;
+  font-weight: 600;
+}
+
+.footer-total {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--gold);
+}
+
+.ticket {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 32px;
+  text-align: center;
+  border-top: 3px dashed var(--gold);
+}
+
+.ticket-title {
+  font-size: 2rem;
+  margin: 14px 0 8px;
+}
+
+.ticket-line {
+  color: var(--text-muted);
+  margin: 4px 0;
+  font-size: 0.9rem;
+}
+
+.ticket-total {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--gold);
+  margin: 16px 0;
+}
+
+.ticket-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+@media (max-width: 640px) {
+  .seat {
+    width: 20px;
+    height: 20px;
+  }
+  .booking-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

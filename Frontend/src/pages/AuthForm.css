@@ -1,0 +1,43 @@
+.auth-page {
+  display: flex;
+  align-items: center;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 36px 32px;
+}
+
+.auth-title {
+  font-size: 2rem;
+  color: var(--gold);
+}
+
+.auth-sub {
+  color: var(--text-muted);
+  margin: 8px 0 24px;
+  font-size: 0.9rem;
+}
+
+.auth-submit {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.auth-switch {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.auth-switch a {
+  color: var(--gold);
+  font-weight: 600;
+}

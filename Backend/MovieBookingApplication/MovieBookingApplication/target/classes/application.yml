@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/moviebookingapp
+    username: root
+    password: sasi
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: a7241b9da370920a90a0c04b8d5016c8523f156e20fc280c305c4fc5a3d7a59d
+  expiration: 3600000
+
+logging:
+  level:
+    org.springframework.security: DEBUG  

@@ -1,0 +1,48 @@
+.hero {
+  padding: 20px 0 36px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 32px;
+}
+
+.hero-title {
+  font-size: 3.2rem;
+  color: var(--gold);
+}
+
+.hero-sub {
+  color: var(--text-muted);
+  margin-top: 8px;
+  font-size: 1rem;
+}
+
+.filters {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.filters input {
+  flex: 1;
+}
+
+.filters select {
+  width: 200px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 22px;
+}
+
+@media (max-width: 640px) {
+  .filters {
+    flex-direction: column;
+  }
+  .filters select {
+    width: 100%;
+  }
+  .hero-title {
+    font-size: 2.4rem;
+  }
+}
